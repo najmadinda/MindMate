@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Feather, Pause, Sprout } from 'lucide-react';
+import { ArrowRight, Feather, Pause, Sprout, type LucideIcon } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { MateHeader } from '../../components/MateHeader';
 import { REDIRECT_OPTIONS, REDIRECT_UI } from '../../content';
@@ -15,7 +15,7 @@ const CARD_STYLE: Record<
   peach: { card: 'bg-peach-100 hover:bg-peach-200/80', iconBg: 'bg-white text-orange-700' },
 };
 
-const ICONS: Record<ChoiceType, React.FC<{ className?: string; strokeWidth?: number }>> = {
+const ICONS: Record<ChoiceType, LucideIcon> = {
   GROW: Sprout,
   PAUSE: Pause,
   LETGO: Feather,
