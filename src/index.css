@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Nunito', ui-rounded, system-ui, -apple-system, sans-serif;
+    color: #1e1b3a;
+    background-color: #f3ecff;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Fredoka', 'Nunito', ui-rounded, system-ui, sans-serif;
+  }
+
+  button,
+  a,
+  input,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.desktop-stage {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 226, 122, 0.45) 0%, transparent 32%),
+    radial-gradient(circle at 86% 20%, rgba(176, 238, 210, 0.5) 0%, transparent 36%),
+    radial-gradient(circle at 80% 84%, rgba(255, 194, 213, 0.45) 0%, transparent 34%),
+    radial-gradient(circle at 15% 85%, rgba(187, 223, 255, 0.5) 0%, transparent 35%),
+    #f6f1ff;
+}
+
+.highlight-pill {
+  display: inline-block;
+  padding: 0.04em 0.4em;
+  border-radius: 0.55em;
+  line-height: 1.25;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.highlight-butter {
+  background-color: #ffe888;
+}
+
+.highlight-lavender {
+  background-color: #dfd6ff;
+}
+
+.highlight-mint {
+  background-color: #b8f1d7;
+}
+
+.highlight-blush {
+  background-color: #ffdae7;
+}
+
+.highlight-sky {
+  background-color: #cce6ff;
+}
+
+.highlight-peach {
+  background-color: #ffddc7;
+}
+
+.phone-scroll::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+.phone-scroll {
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-wiggle-soft,
+  .animate-pop-in,
+  .animate-breathe-orb {
+    animation: none !important;
+  }
+}
